@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+
+    background:#f4f4f4;
+
+}
+
+.main{
+
+    width:1400px;
+    height:700px;
+
+    display:flex;
+
+    border:5px solid black;
+
+}
+
+/* COLUMN WIDTHS */
+
+.col-2{
+    width:16.66%;
+}
+
+.col-3{
+    width:25%;
+}
+
+.col-4{
+    width:33.33%;
+}
+
+.col-5{
+    width:41.66%;
+}
+
+.col-6{
+    width:50%;
+}
+
+.col-7{
+    width:58.33%;
+}
+
+.col-9{
+    width:75%;
+}
+
+/* LEFT */
+
+.left{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.top-left{
+
+    height:50%;
+
+}
+
+.bottom-left{
+
+    height:50%;
+
+}
+
+/* RIGHT */
+
+.right{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.row1{
+
+    height:25%;
+
+    display:flex;
+
+}
+
+.row2{
+
+    height:37.5%;
+
+    display:flex;
+
+}
+
+.row3{
+
+    height:37.5%;
+
+    display:flex;
+
+}
+
+/* COLORS */
+
+.red{
+
+    background:linear-gradient(135deg,#ff416c,#ff4b2b);
+
+}
+
+.yellow{
+
+    background:linear-gradient(135deg,#ffe259,#ffa751);
+
+}
+
+.purple{
+
+    background:linear-gradient(135deg,#8E2DE2,#DA22FF);
+
+}
+
+.cyan{
+
+    background:linear-gradient(135deg,#36D1DC,#5B86E5);
+
+}
+
+.blue{
+
+    background:linear-gradient(135deg,#2193b0,#6dd5ed);
+
+}
+
+.cream{
+
+    background:linear-gradient(135deg,#FFF8DC,#FFFACD);
+
+}
+
+.pink{
+
+    background:linear-gradient(135deg,#FBC2EB,#FECFEF);
+
+}
+
+.orange{
+
+    background:linear-gradient(135deg,#ff512f,#f09819);
+
+}
+
+.green{
+
+    background:linear-gradient(135deg,#11998e,#38ef7d);
+
+}
+
+.peach{
+
+    background:linear-gradient(135deg,#FF9A9E,#FAD0C4);
+
+}
+
+/* BORDER */
+
+.red,
+.yellow,
+.purple,
+.cyan,
+.blue,
+.cream,
+.pink,
+.orange,
+.green,
+.peach{
+
+    border:3px solid black;
+
+}
